@@ -12,7 +12,7 @@ We cannot use all possible pairs of currencies because otherwise the call to the
 
 We also could not include all available currencies, because performance of the graph (see below) decreases after a certain size, and so we limited our program to a subset of currencies.
 
-## Modelling the problem ###
+## Modeling the problem ###
 We modeled the currency arbitrage problem as a graph, so that we can run an algorithm on the graph to find arbitrage opportunities.
 
 ### Graphs ###
@@ -22,7 +22,7 @@ A path between two nodes is a set of edges such that one can start at one node a
 
 We can perform several operations on graphs, such as finding the shortest path between two nodes, and much more. Graph algorithms are a significant field of interest within computer science.
 
-### Modelling currency arbitrage as a graph ###
+### Modeling currency arbitrage as a graph ###
 Every currency is a node in the graph. There is an edge between every pair of currencies, with the exchange rate between them as the edge weight. To find an arbitrage opportunity, we need to find a cycle in the graph (currency_1, currency_2, ..., currency_n, currency_1) such that
 ```
 currency_1_currency_2_fxrate * currency_2_currency_3_fxrate * ... * currency_n_currency_1_fxrate > 1
