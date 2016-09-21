@@ -49,7 +49,7 @@ One interesting problem we faced was floating point arithmetic. Because the exch
 Currency exchange arbitrage opportunities are rare, and even if available, are very short-lived. Also, there are many complications in finding and exploiting these opportunities, such as the presence of brokers and transaction costs.
 
 ## Why this project ##
-This project can obviously not be used for monetary benefit. But we believe there is tremendous educational value in the project. Although the currency arbitrage problem is commonly shown as an example to students learning about graph theoy, there aren't any projects actually showing this in action along with visualizations and real currency data. This project intends to fill this gap.
+This project can obviously not be used for monetary benefit. But we believe there is tremendous educational value in the project. Although the currency arbitrage problem is commonly shown as an example to students learning about graph theory, there aren't any projects actually showing this in action along with visualizations and real currency data. This project intends to fill this gap.
 
 This project is a great example of applying Computer Science to solve a problem in Economics --- we took an Economics problem (currency arbitrage), modeled it as a CS problem (negative cycles in a graph), and used CS theory (Bellman-Ford algorithm) to solve it. It shows the usefulness of CS in solving problems in other domains. [@neelabhg](https://github.com/neelabhg) recently gave a talk showing this project to a camp of high-school students, in the hopes of demonstrating the power of programming.
 
